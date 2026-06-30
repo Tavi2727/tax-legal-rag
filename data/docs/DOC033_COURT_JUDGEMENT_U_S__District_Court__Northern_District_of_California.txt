@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC033
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. District Court, Northern District of California
+SUBTITLE: Tax Shelter Promoter Penalty
+----------------------------------------------------------------------
+
+Case Summary: The government sought penalties against a promoter of an abusive tax shelter involving inflated basis transactions. The court found the promoter made gross valuation misstatements and imposed penalties under Section 6700.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

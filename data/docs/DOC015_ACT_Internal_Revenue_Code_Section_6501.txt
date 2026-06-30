@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC015
+CATEGORY: ACT
+TITLE: Internal Revenue Code Section 6501
+SUBTITLE: Limitations on Assessment and Collection
+----------------------------------------------------------------------
+
+This provision of the U.S. tax code generally requires the IRS to assess additional tax within three years of the filing of a return.
+
+Applicability: This section applies to individual and business taxpayers subject to U.S. federal income tax jurisdiction. Compliance failures may result in penalties, interest, or denial of claimed benefits.
+
+Key considerations: taxpayers should consult current IRS guidance, revenue rulings, and Treasury Regulations interpreting this provision before relying on it for tax positions.

@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC036
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Qualified Business Income Deduction Eligibility
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer's consulting business was challenged as a specified service trade or business ineligible for the full Section 199A deduction. The court analyzed the nature of services provided and limited the deduction based on taxable income thresholds.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

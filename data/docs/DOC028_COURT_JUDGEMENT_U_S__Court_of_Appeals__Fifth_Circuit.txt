@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC028
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Court of Appeals, Fifth Circuit
+SUBTITLE: Captive Insurance Arrangement
+----------------------------------------------------------------------
+
+Case Summary: The IRS challenged deductions for premiums paid to a captive insurance company owned by the taxpayer's family, asserting the arrangement lacked genuine risk shifting and risk distribution. The Circuit Court agreed the arrangement did not constitute bona fide insurance for tax purposes.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

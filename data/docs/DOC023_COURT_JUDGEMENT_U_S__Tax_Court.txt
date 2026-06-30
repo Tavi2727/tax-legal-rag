@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC023
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Charitable Contribution Substantiation
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer claimed a large noncash charitable deduction for donated real property without obtaining a qualified appraisal as required by Treasury Regulations. The court disallowed the deduction in full, holding that strict compliance with substantiation requirements is mandatory regardless of the donation's legitimacy.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

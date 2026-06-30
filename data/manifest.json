@@ -1,0 +1,702 @@
+[
+  {
+    "doc_id": "DOC001",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 162",
+    "subtitle": "Trade or Business Expenses",
+    "filename": "DOC001_ACT_Internal_Revenue_Code_Section_162.txt"
+  },
+  {
+    "doc_id": "DOC002",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 401(k)",
+    "subtitle": "Cash or Deferred Arrangements",
+    "filename": "DOC002_ACT_Internal_Revenue_Code_Section_401_k_.txt"
+  },
+  {
+    "doc_id": "DOC003",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 1031",
+    "subtitle": "Like-Kind Exchanges",
+    "filename": "DOC003_ACT_Internal_Revenue_Code_Section_1031.txt"
+  },
+  {
+    "doc_id": "DOC004",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 179",
+    "subtitle": "Election to Expense Certain Depreciable Assets",
+    "filename": "DOC004_ACT_Internal_Revenue_Code_Section_179.txt"
+  },
+  {
+    "doc_id": "DOC005",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 501(c)(3)",
+    "subtitle": "Tax-Exempt Organizations",
+    "filename": "DOC005_ACT_Internal_Revenue_Code_Section_501_c__3_.txt"
+  },
+  {
+    "doc_id": "DOC006",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 6662",
+    "subtitle": "Accuracy-Related Penalty",
+    "filename": "DOC006_ACT_Internal_Revenue_Code_Section_6662.txt"
+  },
+  {
+    "doc_id": "DOC007",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 7201",
+    "subtitle": "Attempt to Evade or Defeat Tax",
+    "filename": "DOC007_ACT_Internal_Revenue_Code_Section_7201.txt"
+  },
+  {
+    "doc_id": "DOC008",
+    "category": "ACT",
+    "title": "Tax Cuts and Jobs Act of 2017 (TCJA)",
+    "subtitle": "Individual and Corporate Tax Reform",
+    "filename": "DOC008_ACT_Tax_Cuts_and_Jobs_Act_of_2017__TCJA_.txt"
+  },
+  {
+    "doc_id": "DOC009",
+    "category": "ACT",
+    "title": "American Rescue Plan Act of 2021",
+    "subtitle": "Pandemic Relief Tax Provisions",
+    "filename": "DOC009_ACT_American_Rescue_Plan_Act_of_2021.txt"
+  },
+  {
+    "doc_id": "DOC010",
+    "category": "ACT",
+    "title": "Inflation Reduction Act of 2022",
+    "subtitle": "Energy Credits and Corporate Minimum Tax",
+    "filename": "DOC010_ACT_Inflation_Reduction_Act_of_2022.txt"
+  },
+  {
+    "doc_id": "DOC011",
+    "category": "ACT",
+    "title": "Foreign Account Tax Compliance Act (FATCA)",
+    "subtitle": "Foreign Asset Reporting",
+    "filename": "DOC011_ACT_Foreign_Account_Tax_Compliance_Act__FATCA_.txt"
+  },
+  {
+    "doc_id": "DOC012",
+    "category": "ACT",
+    "title": "Bank Secrecy Act",
+    "subtitle": "Report of Foreign Bank and Financial Accounts (FBAR)",
+    "filename": "DOC012_ACT_Bank_Secrecy_Act.txt"
+  },
+  {
+    "doc_id": "DOC013",
+    "category": "ACT",
+    "title": "Affordable Care Act - Net Investment Income Tax",
+    "subtitle": "Section 1411",
+    "filename": "DOC013_ACT_Affordable_Care_Act___Net_Investment_Income_Tax.txt"
+  },
+  {
+    "doc_id": "DOC014",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 199A",
+    "subtitle": "Qualified Business Income Deduction",
+    "filename": "DOC014_ACT_Internal_Revenue_Code_Section_199A.txt"
+  },
+  {
+    "doc_id": "DOC015",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 6501",
+    "subtitle": "Limitations on Assessment and Collection",
+    "filename": "DOC015_ACT_Internal_Revenue_Code_Section_6501.txt"
+  },
+  {
+    "doc_id": "DOC016",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 11",
+    "subtitle": "Corporate Tax Rate",
+    "filename": "DOC016_ACT_Internal_Revenue_Code_Section_11.txt"
+  },
+  {
+    "doc_id": "DOC017",
+    "category": "ACT",
+    "title": "Employee Retention Credit (ERC) Provisions",
+    "subtitle": "CARES Act Section 2301",
+    "filename": "DOC017_ACT_Employee_Retention_Credit__ERC__Provisions.txt"
+  },
+  {
+    "doc_id": "DOC018",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 6321",
+    "subtitle": "Lien for Taxes",
+    "filename": "DOC018_ACT_Internal_Revenue_Code_Section_6321.txt"
+  },
+  {
+    "doc_id": "DOC019",
+    "category": "ACT",
+    "title": "Internal Revenue Code Section 7623",
+    "subtitle": "Whistleblower Awards",
+    "filename": "DOC019_ACT_Internal_Revenue_Code_Section_7623.txt"
+  },
+  {
+    "doc_id": "DOC020",
+    "category": "ACT",
+    "title": "Estate and Gift Tax - Section 2001",
+    "subtitle": "Unified Transfer Tax",
+    "filename": "DOC020_ACT_Estate_and_Gift_Tax___Section_2001.txt"
+  },
+  {
+    "doc_id": "DOC021",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Reasonable Compensation Dispute",
+    "filename": "DOC021_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC022",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Court of Appeals, Ninth Circuit",
+    "subtitle": "Worker Classification Dispute",
+    "filename": "DOC022_COURT_JUDGEMENT_U_S__Court_of_Appeals__Ninth_Circuit.txt"
+  },
+  {
+    "doc_id": "DOC023",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Charitable Contribution Substantiation",
+    "filename": "DOC023_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC024",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. District Court, Southern District of New York",
+    "subtitle": "FBAR Willfulness Penalty",
+    "filename": "DOC024_COURT_JUDGEMENT_U_S__District_Court__Southern_District_of_New_York.txt"
+  },
+  {
+    "doc_id": "DOC025",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Section 1031 Exchange Timing",
+    "filename": "DOC025_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC026",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Supreme Court",
+    "subtitle": "Economic Substance Doctrine",
+    "filename": "DOC026_COURT_JUDGEMENT_U_S__Supreme_Court.txt"
+  },
+  {
+    "doc_id": "DOC027",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Innocent Spouse Relief",
+    "filename": "DOC027_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC028",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Court of Appeals, Fifth Circuit",
+    "subtitle": "Captive Insurance Arrangement",
+    "filename": "DOC028_COURT_JUDGEMENT_U_S__Court_of_Appeals__Fifth_Circuit.txt"
+  },
+  {
+    "doc_id": "DOC029",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Hobby Loss Determination",
+    "filename": "DOC029_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC030",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Conservation Easement Valuation",
+    "filename": "DOC030_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC031",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Court of Appeals, Second Circuit",
+    "subtitle": "Transfer Pricing Adjustment",
+    "filename": "DOC031_COURT_JUDGEMENT_U_S__Court_of_Appeals__Second_Circuit.txt"
+  },
+  {
+    "doc_id": "DOC032",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Passive Activity Loss Limitation",
+    "filename": "DOC032_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC033",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. District Court, Northern District of California",
+    "subtitle": "Tax Shelter Promoter Penalty",
+    "filename": "DOC033_COURT_JUDGEMENT_U_S__District_Court__Northern_District_of_California.txt"
+  },
+  {
+    "doc_id": "DOC034",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Cryptocurrency Reporting Compliance",
+    "filename": "DOC034_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC035",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Court of Appeals, Eleventh Circuit",
+    "subtitle": "Trust Fund Recovery Penalty",
+    "filename": "DOC035_COURT_JUDGEMENT_U_S__Court_of_Appeals__Eleventh_Circuit.txt"
+  },
+  {
+    "doc_id": "DOC036",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Qualified Business Income Deduction Eligibility",
+    "filename": "DOC036_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC037",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Research Credit Documentation",
+    "filename": "DOC037_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC038",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Court of Appeals, Sixth Circuit",
+    "subtitle": "Statute of Limitations on Assessment",
+    "filename": "DOC038_COURT_JUDGEMENT_U_S__Court_of_Appeals__Sixth_Circuit.txt"
+  },
+  {
+    "doc_id": "DOC039",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Employee Retention Credit Eligibility",
+    "filename": "DOC039_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC040",
+    "category": "COURT_JUDGEMENT",
+    "title": "U.S. Tax Court",
+    "subtitle": "Deductibility of Legal Settlement Payments",
+    "filename": "DOC040_COURT_JUDGEMENT_U_S__Tax_Court.txt"
+  },
+  {
+    "doc_id": "DOC041",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Reasonable Compensation Planning",
+    "filename": "DOC041_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC042",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Worker Classification Risk Management",
+    "filename": "DOC042_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC043",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Charitable Giving Compliance",
+    "filename": "DOC043_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC044",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "FBAR and Foreign Account Disclosure",
+    "filename": "DOC044_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC045",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Like-Kind Exchange Timing Discipline",
+    "filename": "DOC045_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC046",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Economic Substance Risk Assessment",
+    "filename": "DOC046_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC047",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Innocent Spouse Relief Strategy",
+    "filename": "DOC047_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC048",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Captive Insurance Structuring",
+    "filename": "DOC048_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC049",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Hobby Loss Avoidance",
+    "filename": "DOC049_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC050",
+    "category": "POV",
+    "title": "Practitioner Perspective",
+    "subtitle": "Conservation Easement Valuation Diligence",
+    "filename": "DOC050_POV_Practitioner_Perspective.txt"
+  },
+  {
+    "doc_id": "DOC051",
+    "category": "ACT",
+    "title": "Provision Regarding Section 199A Qbi Limitation Phase-Out For Specified Service Businesses",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC051_ACT_Provision_Regarding_Section_199A_Qbi_Limitation_Phase_Out_Fo.txt"
+  },
+  {
+    "doc_id": "DOC052",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Net Operating Loss Carryforward Limitations Post-Tcja",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC052_COURT_JUDGEMENT_Dispute_Concerning_Net_Operating_Loss_Carryforward_Limitatio.txt"
+  },
+  {
+    "doc_id": "DOC053",
+    "category": "POV",
+    "title": "Planning Considerations for Excess Business Loss Limitation Under Section 461(L)",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC053_POV_Planning_Considerations_for_Excess_Business_Loss_Limitation_.txt"
+  },
+  {
+    "doc_id": "DOC054",
+    "category": "ACT",
+    "title": "Provision Regarding Foreign Tax Credit Limitation Calculations",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC054_ACT_Provision_Regarding_Foreign_Tax_Credit_Limitation_Calculatio.txt"
+  },
+  {
+    "doc_id": "DOC055",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Section 1202 Qualified Small Business Stock Exclusion",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC055_COURT_JUDGEMENT_Dispute_Concerning_Section_1202_Qualified_Small_Business_Sto.txt"
+  },
+  {
+    "doc_id": "DOC056",
+    "category": "POV",
+    "title": "Planning Considerations for Self-Employment Tax Treatment Of Llc Members",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC056_POV_Planning_Considerations_for_Self_Employment_Tax_Treatment_Of.txt"
+  },
+  {
+    "doc_id": "DOC057",
+    "category": "ACT",
+    "title": "Provision Regarding Home Office Deduction Substantiation Requirements",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC057_ACT_Provision_Regarding_Home_Office_Deduction_Substantiation_Req.txt"
+  },
+  {
+    "doc_id": "DOC058",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Section 280E Limitations For Cannabis Businesses",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC058_COURT_JUDGEMENT_Dispute_Concerning_Section_280E_Limitations_For_Cannabis_Bus.txt"
+  },
+  {
+    "doc_id": "DOC059",
+    "category": "POV",
+    "title": "Planning Considerations for Installment Sale Method Reporting Under Section 453",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC059_POV_Planning_Considerations_for_Installment_Sale_Method_Reportin.txt"
+  },
+  {
+    "doc_id": "DOC060",
+    "category": "ACT",
+    "title": "Provision Regarding Section 6700 Abusive Tax Shelter Promoter Penalties",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC060_ACT_Provision_Regarding_Section_6700_Abusive_Tax_Shelter_Promote.txt"
+  },
+  {
+    "doc_id": "DOC061",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Offer In Compromise Eligibility Standards",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC061_COURT_JUDGEMENT_Dispute_Concerning_Offer_In_Compromise_Eligibility_Standards.txt"
+  },
+  {
+    "doc_id": "DOC062",
+    "category": "POV",
+    "title": "Planning Considerations for Irs Collection Due Process Hearing Rights",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC062_POV_Planning_Considerations_for_Irs_Collection_Due_Process_Heari.txt"
+  },
+  {
+    "doc_id": "DOC063",
+    "category": "ACT",
+    "title": "Provision Regarding Section 7491 Burden Of Production Shift In Irs Examinations",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC063_ACT_Provision_Regarding_Section_7491_Burden_Of_Production_Shift_.txt"
+  },
+  {
+    "doc_id": "DOC064",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning State Residency And Domicile Tax Disputes",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC064_COURT_JUDGEMENT_Dispute_Concerning_State_Residency_And_Domicile_Tax_Disputes.txt"
+  },
+  {
+    "doc_id": "DOC065",
+    "category": "POV",
+    "title": "Planning Considerations for Section 6038 Foreign Corporation Reporting Penalties",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC065_POV_Planning_Considerations_for_Section_6038_Foreign_Corporation.txt"
+  },
+  {
+    "doc_id": "DOC066",
+    "category": "ACT",
+    "title": "Provision Regarding Partnership Audit Regime Under The Bba",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC066_ACT_Provision_Regarding_Partnership_Audit_Regime_Under_The_Bba.txt"
+  },
+  {
+    "doc_id": "DOC067",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Cost Segregation Studies And Bonus Depreciation",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC067_COURT_JUDGEMENT_Dispute_Concerning_Cost_Segregation_Studies_And_Bonus_Deprec.txt"
+  },
+  {
+    "doc_id": "DOC068",
+    "category": "POV",
+    "title": "Planning Considerations for Section 4940 Private Foundation Excise Tax",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC068_POV_Planning_Considerations_for_Section_4940_Private_Foundation_.txt"
+  },
+  {
+    "doc_id": "DOC069",
+    "category": "ACT",
+    "title": "Provision Regarding Qualified Opportunity Zone Deferral Requirements",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC069_ACT_Provision_Regarding_Qualified_Opportunity_Zone_Deferral_Requ.txt"
+  },
+  {
+    "doc_id": "DOC070",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Section 6694 Return Preparer Penalties",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC070_COURT_JUDGEMENT_Dispute_Concerning_Section_6694_Return_Preparer_Penalties.txt"
+  },
+  {
+    "doc_id": "DOC071",
+    "category": "POV",
+    "title": "Planning Considerations for Worker Classification Under State Abc Tests",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC071_POV_Planning_Considerations_for_Worker_Classification_Under_Stat.txt"
+  },
+  {
+    "doc_id": "DOC072",
+    "category": "ACT",
+    "title": "Provision Regarding Ira Early Withdrawal Penalty Exceptions",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC072_ACT_Provision_Regarding_Ira_Early_Withdrawal_Penalty_Exceptions.txt"
+  },
+  {
+    "doc_id": "DOC073",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Section 6038D Specified Foreign Financial Asset Reporting",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC073_COURT_JUDGEMENT_Dispute_Concerning_Section_6038D_Specified_Foreign_Financial.txt"
+  },
+  {
+    "doc_id": "DOC074",
+    "category": "POV",
+    "title": "Planning Considerations for S Corporation Reasonable Cause For Late Election Relief",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC074_POV_Planning_Considerations_for_S_Corporation_Reasonable_Cause_F.txt"
+  },
+  {
+    "doc_id": "DOC075",
+    "category": "ACT",
+    "title": "Provision Regarding Section 351 Tax-Free Incorporation Requirements",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC075_ACT_Provision_Regarding_Section_351_Tax_Free_Incorporation_Requi.txt"
+  },
+  {
+    "doc_id": "DOC076",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Disguised Sale Rules Under Partnership Taxation",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC076_COURT_JUDGEMENT_Dispute_Concerning_Disguised_Sale_Rules_Under_Partnership_Ta.txt"
+  },
+  {
+    "doc_id": "DOC077",
+    "category": "POV",
+    "title": "Planning Considerations for Tax Treatment Of Cancellation Of Debt Income",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC077_POV_Planning_Considerations_for_Tax_Treatment_Of_Cancellation_Of.txt"
+  },
+  {
+    "doc_id": "DOC078",
+    "category": "ACT",
+    "title": "Provision Regarding Section 469 Material Participation Tests",
+    "subtitle": "Code Provision Summary",
+    "filename": "DOC078_ACT_Provision_Regarding_Section_469_Material_Participation_Tests.txt"
+  },
+  {
+    "doc_id": "DOC079",
+    "category": "COURT_JUDGEMENT",
+    "title": "Dispute Concerning Statute Of Limitations On Refund Claims",
+    "subtitle": "Litigation Summary",
+    "filename": "DOC079_COURT_JUDGEMENT_Dispute_Concerning_Statute_Of_Limitations_On_Refund_Claims.txt"
+  },
+  {
+    "doc_id": "DOC080",
+    "category": "POV",
+    "title": "Planning Considerations for Section 7206 Tax Return Preparer Fraud",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC080_POV_Planning_Considerations_for_Section_7206_Tax_Return_Preparer.txt"
+  },
+  {
+    "doc_id": "DOC081",
+    "category": "POV",
+    "title": "General Tax Compliance Note 80",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC081_POV_General_Tax_Compliance_Note_80.txt"
+  },
+  {
+    "doc_id": "DOC082",
+    "category": "POV",
+    "title": "General Tax Compliance Note 81",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC082_POV_General_Tax_Compliance_Note_81.txt"
+  },
+  {
+    "doc_id": "DOC083",
+    "category": "POV",
+    "title": "General Tax Compliance Note 82",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC083_POV_General_Tax_Compliance_Note_82.txt"
+  },
+  {
+    "doc_id": "DOC084",
+    "category": "POV",
+    "title": "General Tax Compliance Note 83",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC084_POV_General_Tax_Compliance_Note_83.txt"
+  },
+  {
+    "doc_id": "DOC085",
+    "category": "POV",
+    "title": "General Tax Compliance Note 84",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC085_POV_General_Tax_Compliance_Note_84.txt"
+  },
+  {
+    "doc_id": "DOC086",
+    "category": "POV",
+    "title": "General Tax Compliance Note 85",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC086_POV_General_Tax_Compliance_Note_85.txt"
+  },
+  {
+    "doc_id": "DOC087",
+    "category": "POV",
+    "title": "General Tax Compliance Note 86",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC087_POV_General_Tax_Compliance_Note_86.txt"
+  },
+  {
+    "doc_id": "DOC088",
+    "category": "POV",
+    "title": "General Tax Compliance Note 87",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC088_POV_General_Tax_Compliance_Note_87.txt"
+  },
+  {
+    "doc_id": "DOC089",
+    "category": "POV",
+    "title": "General Tax Compliance Note 88",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC089_POV_General_Tax_Compliance_Note_88.txt"
+  },
+  {
+    "doc_id": "DOC090",
+    "category": "POV",
+    "title": "General Tax Compliance Note 89",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC090_POV_General_Tax_Compliance_Note_89.txt"
+  },
+  {
+    "doc_id": "DOC091",
+    "category": "POV",
+    "title": "General Tax Compliance Note 90",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC091_POV_General_Tax_Compliance_Note_90.txt"
+  },
+  {
+    "doc_id": "DOC092",
+    "category": "POV",
+    "title": "General Tax Compliance Note 91",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC092_POV_General_Tax_Compliance_Note_91.txt"
+  },
+  {
+    "doc_id": "DOC093",
+    "category": "POV",
+    "title": "General Tax Compliance Note 92",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC093_POV_General_Tax_Compliance_Note_92.txt"
+  },
+  {
+    "doc_id": "DOC094",
+    "category": "POV",
+    "title": "General Tax Compliance Note 93",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC094_POV_General_Tax_Compliance_Note_93.txt"
+  },
+  {
+    "doc_id": "DOC095",
+    "category": "POV",
+    "title": "General Tax Compliance Note 94",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC095_POV_General_Tax_Compliance_Note_94.txt"
+  },
+  {
+    "doc_id": "DOC096",
+    "category": "POV",
+    "title": "General Tax Compliance Note 95",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC096_POV_General_Tax_Compliance_Note_95.txt"
+  },
+  {
+    "doc_id": "DOC097",
+    "category": "POV",
+    "title": "General Tax Compliance Note 96",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC097_POV_General_Tax_Compliance_Note_96.txt"
+  },
+  {
+    "doc_id": "DOC098",
+    "category": "POV",
+    "title": "General Tax Compliance Note 97",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC098_POV_General_Tax_Compliance_Note_97.txt"
+  },
+  {
+    "doc_id": "DOC099",
+    "category": "POV",
+    "title": "General Tax Compliance Note 98",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC099_POV_General_Tax_Compliance_Note_98.txt"
+  },
+  {
+    "doc_id": "DOC100",
+    "category": "POV",
+    "title": "General Tax Compliance Note 99",
+    "subtitle": "Practitioner Perspective",
+    "filename": "DOC100_POV_General_Tax_Compliance_Note_99.txt"
+  }
+]

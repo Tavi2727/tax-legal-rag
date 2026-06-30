@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC027
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Innocent Spouse Relief
+----------------------------------------------------------------------
+
+Case Summary: A taxpayer sought relief from joint and several liability for understated tax attributable to her former spouse's unreported income. The court evaluated knowledge, financial hardship, and the equities of the situation, granting partial relief under Section 6015(f).
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

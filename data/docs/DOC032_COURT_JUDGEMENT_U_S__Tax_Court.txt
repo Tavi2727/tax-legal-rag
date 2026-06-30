@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC032
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Passive Activity Loss Limitation
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer claimed real estate professional status to deduct rental losses against ordinary income. The court found the taxpayer failed to satisfy the material participation and 750-hour requirements, disallowing the losses under the passive activity rules.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

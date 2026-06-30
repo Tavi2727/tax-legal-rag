@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC021
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Reasonable Compensation Dispute
+----------------------------------------------------------------------
+
+Case Summary: Petitioner, a closely-held S corporation, paid its sole shareholder-employee a modest salary and large distributions. The Commissioner reclassified a portion of distributions as wages subject to employment tax, asserting the compensation was unreasonably low relative to services performed. The Tax Court applied a multi-factor analysis including comparable industry salaries, employee qualifications, and complexity of the business, ultimately sustaining a partial reclassification.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

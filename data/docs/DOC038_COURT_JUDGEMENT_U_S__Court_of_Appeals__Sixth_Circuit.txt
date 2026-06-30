@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC038
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Court of Appeals, Sixth Circuit
+SUBTITLE: Statute of Limitations on Assessment
+----------------------------------------------------------------------
+
+Case Summary: The IRS assessed additional tax beyond the standard three-year period, asserting a substantial omission of gross income justified the extended six-year limitations period. The court agreed the omission exceeded 25% of reported gross income.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

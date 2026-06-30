@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC017
+CATEGORY: ACT
+TITLE: Employee Retention Credit (ERC) Provisions
+SUBTITLE: CARES Act Section 2301
+----------------------------------------------------------------------
+
+This provision of the U.S. tax code provided a refundable payroll tax credit for employers who retained employees during COVID-19 disruptions.
+
+Applicability: This section applies to individual and business taxpayers subject to U.S. federal income tax jurisdiction. Compliance failures may result in penalties, interest, or denial of claimed benefits.
+
+Key considerations: taxpayers should consult current IRS guidance, revenue rulings, and Treasury Regulations interpreting this provision before relying on it for tax positions.

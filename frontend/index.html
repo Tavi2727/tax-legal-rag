@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Tax & Legal Knowledge Assistant</title>
+<style>
+  :root{
+    --bg:#0f1410; --panel:#161d18; --panel2:#1c241e; --line:#2a352c;
+    --ink:#eef1ec; --ink-dim:#9fb0a3; --accent:#c98a3c; --accent2:#5c8a6a;
+    --mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+    --serif: 'Source Serif Pro', Georgia, serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:var(--serif);background:var(--bg);color:var(--ink);height:100vh;overflow:hidden;}
+  .app{display:grid;grid-template-columns:300px 1fr;height:100vh;}
+  .sidebar{background:var(--panel);border-right:1px solid var(--line);padding:20px;overflow-y:auto;}
+  .brand{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;}
+  .brand h1{font-family:var(--serif);font-size:20px;margin:2px 0 18px;color:var(--ink);font-weight:600;}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px;}
+  .stat{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:10px;}
+  .stat .n{font-family:var(--mono);font-size:20px;color:var(--accent);}
+  .stat .l{font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.05em;}
+  .section-title{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-dim);margin:18px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;}
+  .toggle-row{display:flex;gap:6px;margin-bottom:10px;}
+  .toggle-row button{flex:1;background:var(--panel2);border:1px solid var(--line);color:var(--ink-dim);padding:7px 4px;border-radius:5px;font-size:11px;cursor:pointer;font-family:var(--mono);}
+  .toggle-row button.active{background:var(--accent);color:#1a1208;border-color:var(--accent);font-weight:600;}
+  .doc-list{font-size:12px;color:var(--ink-dim);max-height:220px;overflow-y:auto;}
+  .doc-item{padding:6px 0;border-bottom:1px solid var(--line);}
+  .doc-item b{color:var(--ink);font-weight:600;}
+  .doc-cat{display:inline-block;font-family:var(--mono);font-size:9px;padding:1px 5px;border-radius:3px;background:var(--panel2);border:1px solid var(--line);margin-right:6px;color:var(--accent2);}
+  .main{display:flex;flex-direction:column;height:100vh;}
+  .topbar{padding:16px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;}
+  .topbar h2{margin:0;font-size:16px;font-weight:500;color:var(--ink-dim);}
+  .topbar .badge{font-family:var(--mono);font-size:11px;background:var(--panel2);border:1px solid var(--line);padding:4px 10px;border-radius:20px;color:var(--accent2);}
+  .chat{flex:1;overflow-y:auto;padding:24px;display:flex;flex-direction:column;gap:18px;}
+  .msg{max-width:760px;}
+  .msg.user{align-self:flex-end;background:var(--panel2);border:1px solid var(--line);border-radius:10px 10px 2px 10px;padding:12px 16px;}
+  .msg.bot{align-self:flex-start;}
+  .msg.bot .bubble{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:2px 10px 10px 10px;padding:14px 18px;white-space:pre-wrap;line-height:1.55;}
+  .sources{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;}
+  .source-chip{font-family:var(--mono);font-size:10px;background:var(--panel2);border:1px solid var(--line);padding:3px 8px;border-radius:12px;color:var(--ink-dim);}
+  .empty{margin:auto;text-align:center;color:var(--ink-dim);max-width:480px;}
+  .empty h3{color:var(--ink);font-weight:500;font-size:22px;}
+  .composer{padding:18px 24px;border-top:1px solid var(--line);background:var(--panel);}
+  .composer-row{display:flex;gap:10px;}
+  textarea{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:12px 14px;font-family:var(--serif);font-size:14px;resize:none;height:46px;}
+  textarea:focus{outline:none;border-color:var(--accent);}
+  button.send{background:var(--accent);border:none;color:#1a1208;font-weight:600;padding:0 22px;border-radius:8px;cursor:pointer;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.05em;}
+  button.send:disabled{opacity:.5;cursor:default;}
+  ::-webkit-scrollbar{width:8px;} ::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px;}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">Hybrid RAG · US Tax &amp; Legal</div>
+    <h1>Knowledge Assistant</h1>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="n" id="statDocs">—</div><div class="l">Documents</div></div>
+      <div class="stat"><div class="n" id="statGolden">—</div><div class="l">Golden Set</div></div>
+    </div>
+
+    <div class="section-title">Search Mode (chat uses hybrid)</div>
+    <div class="toggle-row">
+      <button data-alpha="1" id="modeKeyword">Keyword</button>
+      <button data-alpha="0.5" id="modeHybrid" class="active">Hybrid</button>
+      <button data-alpha="0" id="modeVector">Vector</button>
+    </div>
+
+    <div class="section-title">Golden Set Lookup</div>
+    <input id="goldenSearch" placeholder="Search 100 golden Q&A..." style="width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--ink);padding:8px 10px;border-radius:6px;font-size:12px;margin-bottom:8px;">
+    <div class="doc-list" id="goldenResults"></div>
+
+    <div class="section-title">Document Library</div>
+    <div class="doc-list" id="docList">Loading…</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <h2>Ask about acts, court judgements, and POV notes (US Tax &amp; Legal)</h2>
+      <span class="badge" id="searchModeBadge">hybrid search</span>
+    </div>
+
+    <div class="chat" id="chat">
+      <div class="empty" id="emptyState">
+        <h3>What would you like to discover?</h3>
+        <p>Ask a question about US tax code sections, court judgements, or practitioner POV notes. The assistant runs hybrid (keyword + vector) search across 100 indexed documents and cites its sources.</p>
+      </div>
+    </div>
+
+    <div class="composer">
+      <div class="composer-row">
+        <textarea id="input" placeholder="e.g. What happens if I miss the 45-day identification window in a 1031 exchange?"></textarea>
+        <button class="send" id="sendBtn">Ask →</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+const API = ""; // same origin
+let alpha = 0.5;
+
+async function loadStats(){
+  const r = await fetch(API + "/api/stats");
+  const d = await r.json();
+  document.getElementById("statDocs").textContent = d.documents;
+  document.getElementById("statGolden").textContent = d.golden_set_size;
+}
+
+async function loadDocs(){
+  const r = await fetch(API + "/api/docs");
+  const d = await r.json();
+  const el = document.getElementById("docList");
+  el.innerHTML = d.documents.slice(0,100).map(doc =>
+    `<div class="doc-item"><span class="doc-cat">${doc.category}</span><b>${doc.doc_id}</b><br>${doc.title}</div>`
+  ).join("");
+}
+
+async function searchGolden(q){
+  const r = await fetch(API + "/api/golden-set?q=" + encodeURIComponent(q) + "&limit=15");
+  const d = await r.json();
+  const el = document.getElementById("goldenResults");
+  if(!d.results || !d.results.length){ el.innerHTML = '<div style="padding:8px 0;color:var(--ink-dim)">No matches</div>'; return; }
+  el.innerHTML = d.results.map(g => `<div class="doc-item"><b>${g.ID}</b> — ${g.Question}</div>`).join("");
+}
+
+document.getElementById("goldenSearch").addEventListener("input", e => searchGolden(e.target.value));
+
+[["modeKeyword",1],["modeHybrid",0.5],["modeVector",0]].forEach(([id,a])=>{
+  document.getElementById(id).addEventListener("click", ()=>{
+    alpha = a;
+    document.querySelectorAll(".toggle-row button").forEach(b=>b.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+    const label = a===1?"keyword search":a===0?"vector search":"hybrid search";
+    document.getElementById("searchModeBadge").textContent = label;
+  });
+});
+
+function addMessage(role, html){
+  document.getElementById("emptyState")?.remove();
+  const chat = document.getElementById("chat");
+  const wrap = document.createElement("div");
+  wrap.className = "msg " + role;
+  if(role === "user"){
+    wrap.textContent = html;
+  } else {
+    wrap.innerHTML = `<div class="bubble">${html}</div>`;
+  }
+  chat.appendChild(wrap);
+  chat.scrollTop = chat.scrollHeight;
+  return wrap;
+}
+
+function escapeHtml(s){
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+async function ask(){
+  const input = document.getElementById("input");
+  const q = input.value.trim();
+  if(!q) return;
+  input.value = "";
+  addMessage("user", q);
+  const sendBtn = document.getElementById("sendBtn");
+  sendBtn.disabled = true;
+
+  const r = await fetch(API + "/api/search", {
+    method: "POST", headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({query: q, top_k: 5, alpha})
+  });
+  const d = await r.json();
+
+  let body;
+  if(!d.results.length){
+    body = "No matching documents found. Try different keywords.";
+  } else {
+    body = `<b>Top matches (${alpha===1?'keyword':alpha===0?'vector':'hybrid'} search):</b>\n\n` +
+      d.results.map(res => `<b>${escapeHtml(res.title)}</b> <span style="color:var(--accent2);font-family:var(--mono);font-size:11px">[${res.category} · ${res.doc_id} · score ${res.score}]</span>\n${escapeHtml(res.snippet)}`).join("\n\n");
+  }
+  const m = addMessage("bot", body);
+  const chips = d.results.map(r=>`<span class="source-chip">${r.doc_id}</span>`).join("");
+  if(chips){
+    const div = document.createElement("div");
+    div.className = "sources";
+    div.innerHTML = chips;
+    m.querySelector(".bubble").after(div);
+  }
+  sendBtn.disabled = false;
+}
+
+document.getElementById("sendBtn").addEventListener("click", ask);
+document.getElementById("input").addEventListener("keydown", e=>{
+  if(e.key==="Enter" && !e.shiftKey){ e.preventDefault(); ask(); }
+});
+
+loadStats(); loadDocs(); searchGolden("");
+</script>
+</body>
+</html>

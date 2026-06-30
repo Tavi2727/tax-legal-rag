@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC006
+CATEGORY: ACT
+TITLE: Internal Revenue Code Section 6662
+SUBTITLE: Accuracy-Related Penalty
+----------------------------------------------------------------------
+
+This provision of the U.S. tax code imposes a penalty on underpayments attributable to negligence, substantial understatement, or disregard of rules.
+
+Applicability: This section applies to individual and business taxpayers subject to U.S. federal income tax jurisdiction. Compliance failures may result in penalties, interest, or denial of claimed benefits.
+
+Key considerations: taxpayers should consult current IRS guidance, revenue rulings, and Treasury Regulations interpreting this provision before relying on it for tax positions.

@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC035
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Court of Appeals, Eleventh Circuit
+SUBTITLE: Trust Fund Recovery Penalty
+----------------------------------------------------------------------
+
+Case Summary: A corporate officer was assessed a trust fund recovery penalty for unpaid payroll taxes. The court examined whether the officer was a 'responsible person' with the authority to direct payment of withheld taxes, affirming liability based on check-signing authority.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

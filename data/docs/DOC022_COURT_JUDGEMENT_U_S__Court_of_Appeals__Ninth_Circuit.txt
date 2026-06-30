@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC022
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Court of Appeals, Ninth Circuit
+SUBTITLE: Worker Classification Dispute
+----------------------------------------------------------------------
+
+Case Summary: The appellant company classified delivery drivers as independent contractors. The IRS argued for employee status under the common-law control test, focusing on behavioral control, financial control, and the relationship of the parties. The Circuit Court affirmed the Tax Court's finding that the degree of control exercised over schedules and methods supported employee classification.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

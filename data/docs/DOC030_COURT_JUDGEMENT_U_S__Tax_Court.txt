@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC030
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Conservation Easement Valuation
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer claimed a charitable deduction for a conservation easement based on an appraisal using the before-and-after valuation method. The court rejected the appraiser's highest-and-best-use assumptions as speculative and substantially reduced the allowed deduction.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

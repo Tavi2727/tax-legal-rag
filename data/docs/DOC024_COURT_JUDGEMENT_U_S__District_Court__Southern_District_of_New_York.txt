@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC024
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. District Court, Southern District of New York
+SUBTITLE: FBAR Willfulness Penalty
+----------------------------------------------------------------------
+
+Case Summary: The government sought willful FBAR penalties against a taxpayer who failed to report a foreign bank account for several years. The court found that recklessness in failing to review tax return questions about foreign accounts satisfied the willfulness standard, upholding penalties of 50% of the account's high balance.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

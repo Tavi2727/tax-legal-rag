@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC026
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Supreme Court
+SUBTITLE: Economic Substance Doctrine
+----------------------------------------------------------------------
+
+Case Summary: The Court addressed whether a transaction lacking economic substance beyond tax benefits could be respected for tax purposes. Applying the codified economic substance doctrine, the Court held that a transaction must have both objective economic effect and a subjective non-tax business purpose to be respected.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

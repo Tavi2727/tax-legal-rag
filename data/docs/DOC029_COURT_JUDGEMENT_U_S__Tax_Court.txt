@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC029
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Hobby Loss Determination
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer reported consistent losses from a horse breeding activity over multiple years. Applying the nine factors under Treasury Regulation 1.183-2, the court found the activity lacked a profit motive and disallowed losses in excess of income from the activity.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

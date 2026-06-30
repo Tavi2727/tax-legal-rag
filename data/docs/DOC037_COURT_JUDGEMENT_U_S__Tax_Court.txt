@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC037
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Research Credit Documentation
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer claimed research tax credits under Section 41 without contemporaneous documentation linking expenses to qualified research activities. The court applied the Cohan rule to estimate a reduced allowable credit amount.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

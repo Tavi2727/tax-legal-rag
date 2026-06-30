@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC031
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Court of Appeals, Second Circuit
+SUBTITLE: Transfer Pricing Adjustment
+----------------------------------------------------------------------
+
+Case Summary: The Commissioner reallocated income between related multinational entities under Section 482, asserting the controlled transactions were not conducted at arm's length. The court upheld the adjustment, finding the taxpayer's comparable selection methodology unreliable.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.

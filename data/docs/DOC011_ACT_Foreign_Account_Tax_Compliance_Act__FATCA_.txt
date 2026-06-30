@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC011
+CATEGORY: ACT
+TITLE: Foreign Account Tax Compliance Act (FATCA)
+SUBTITLE: Foreign Asset Reporting
+----------------------------------------------------------------------
+
+This provision of the U.S. tax code requires U.S. taxpayers to report foreign financial assets and foreign institutions to report U.S. account holders.
+
+Applicability: This section applies to individual and business taxpayers subject to U.S. federal income tax jurisdiction. Compliance failures may result in penalties, interest, or denial of claimed benefits.
+
+Key considerations: taxpayers should consult current IRS guidance, revenue rulings, and Treasury Regulations interpreting this provision before relying on it for tax positions.

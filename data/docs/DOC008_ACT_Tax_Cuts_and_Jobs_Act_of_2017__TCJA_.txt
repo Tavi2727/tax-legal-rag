@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC008
+CATEGORY: ACT
+TITLE: Tax Cuts and Jobs Act of 2017 (TCJA)
+SUBTITLE: Individual and Corporate Tax Reform
+----------------------------------------------------------------------
+
+This provision of the U.S. tax code lowered corporate tax rates, nearly doubled the standard deduction, and capped the state and local tax deduction.
+
+Applicability: This section applies to individual and business taxpayers subject to U.S. federal income tax jurisdiction. Compliance failures may result in penalties, interest, or denial of claimed benefits.
+
+Key considerations: taxpayers should consult current IRS guidance, revenue rulings, and Treasury Regulations interpreting this provision before relying on it for tax positions.

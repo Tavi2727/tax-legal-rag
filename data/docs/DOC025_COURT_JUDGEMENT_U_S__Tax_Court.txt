@@ -1,0 +1,11 @@
+DOCUMENT ID: DOC025
+CATEGORY: COURT_JUDGEMENT
+TITLE: U.S. Tax Court
+SUBTITLE: Section 1031 Exchange Timing
+----------------------------------------------------------------------
+
+Case Summary: Taxpayer attempted a like-kind exchange but failed to identify replacement property within the 45-day identification window. The court strictly applied the statutory deadlines, disallowing deferral treatment and requiring recognition of the entire realized gain.
+
+Holding: The court's decision in this matter clarifies the application of relevant Internal Revenue Code provisions and underlying Treasury Regulations to the specific fact pattern presented.
+
+Practical Impact: Practitioners advising similarly situated taxpayers should consider this precedent when evaluating audit risk and structuring compliant transactions.
